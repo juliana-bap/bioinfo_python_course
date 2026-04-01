@@ -1,6 +1,6 @@
 # Gene Co-Expression Network Analysis in Python
 
-Final project for the course **"Python for Bioinformatics"** (Instructor: Prof. Gilderlânio Santana), completed during my Ph.D. in Bioinformatics.
+Final project for the course **"Python for Bioinformatics"** (Instructor: Prof. Gilderlânio Santana), completed during my Ph.D.
 
 ## About This Project
 
@@ -66,3 +66,7 @@ The notebook expects a tab-separated count matrix file named `GeneExpressionData
 ## Author
 
 Juliana Pinto -- Ph.D. student in Genetics and Molecular Biology
+=======
+# bioinfo_python_course
+Repository for the final project of the Python for Bioinformatics course of the Graduate Program in Genetics and Molecular Biology at the Federal University of Pará.
+
